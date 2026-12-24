@@ -1,4 +1,4 @@
-# Eriscope | SQL
+# AeroScope | SQL
 
 SQL Server analysis of US flight performance, including arrival and departure punctuality, cancellations, diversions, airline performance, monthly trends and reported delay causes.
 

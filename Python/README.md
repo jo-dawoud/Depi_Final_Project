@@ -1,4 +1,4 @@
-# Eriscope | Python Data Preparation
+# AeroScope | Python Data Preparation
 
 Python notebooks for understanding, auditing, cleaning, exploring and preparing the 2015 US flight dataset for SQL analysis.
 

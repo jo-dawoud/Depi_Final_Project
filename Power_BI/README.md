@@ -1,19 +1,35 @@
-# AeroScope | Power BI
+# AeroScope | Power BI Report
 
-Interactive flight performance report covering 2015 US domestic flights.
+**Flight Performance Intelligence — U.S. flights, 2015**
+
+[Open the PBIX](AeroScope.pbix) · [Live AeroScope Experience](https://aeroscope-experience.vercel.app) · [Project story](../README.md)
+
+AeroScope brings the complete flight performance analysis into one interactive report, with a home page and seven analytical views. Each view is shown in light and dark mode below.
 
 ## Open the report
 
-Download `AeroScope.pbix` and open it in a compatible version of Power BI Desktop. The supplied report is preserved byte-for-byte. Refresh may require access to the original data source and credentials. Runtime interactions and refresh were not independently tested.
+Download `AeroScope.pbix` and open it in a compatible version of Power BI Desktop. The project owner has confirmed that the repository already contains the latest report with the new home page; the PBIX itself was not replaced during this gallery update. Refresh may require the original data source and credentials. Runtime interactions and refresh were not independently retested.
 
 ## Contents
 
-- `Theme.json`: registered custom report theme extracted from the PBIX. Dark/light page backgrounds remain embedded in the report.
-- `DAX_Queries/`: saved queries extracted from the report.
-- `DAX_Measures.md`: historical measure reference, not verified against the final model.
-- `Screenshots/`: supplied screenshots, cropped and proportionally resized/padded to 1920 × 1080. Original JPEG detail cannot be recovered by upscaling.
+- [Theme.json](Theme.json): registered custom report theme; page backgrounds remain embedded in the report.
+- [DAX Queries](DAX_Queries): saved queries extracted from the report.
+- [DAX Measures](DAX_Measures.md): historical measure reference, not independently verified against the final model.
+- [Screenshots](Screenshots): 16 supplied report screenshots. Original 14 screenshots were previously resized/padded to 1920 × 1080; the two new home screenshots retain their supplied WebP dimensions.
 
 ## Report gallery
+
+### 00 | Home — Flight Performance Intelligence
+
+The home page is the report's entry point: launch the Executive Overview, navigate directly to an analysis view, switch themes, or open AeroScope Experience.
+
+**Dark mode**
+
+![Home — Dark](Screenshots/Dark/00_Home_Page.webp)
+
+**Light mode**
+
+![Home — Light](Screenshots/Light/00_Home_Page.webp)
 
 ### 01 | Executive Overview
 

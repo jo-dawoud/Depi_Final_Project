@@ -39,4 +39,4 @@ Arrival delays and cancellations varied across months and airlines. June had the
 - Airport counts exclude rows marked for provisional airport mapping review; the earlier Task 04 report identified 28 such rows.
 - Findings are descriptive and do not establish causes of delays or cancellations.
 
-**Source:** `notebooks/04_exploratory_data_analysis.ipynb` (saved outputs).
+**Source:** [Exploratory data analysis notebook](../Notebooks/05_exploratory_data_analysis.ipynb) (saved outputs).
